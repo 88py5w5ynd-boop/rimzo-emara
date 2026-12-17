@@ -265,7 +265,7 @@ footer a{display:block;line-height:44px;padding:0 2px}
     <p class="lede">اكتب اسمك ورقمك والوحدة اللي عايز تعرف عنها. بنرد على واتساب في نفس اليوم.</p>
     <form id="ask">
       <div class="field"><label for="n">الاسم</label><input id="n" required autocomplete="name" placeholder="اسمك"></div>
-      <div class="field"><label for="p">الموبايل</label><input id="p" type="tel" required inputmode="tel" autocomplete="tel" pattern="[0-9+ ()-]{8,16}" placeholder="01xxxxxxxxx"></div>
+      <div class="field"><label for="p">الموبايل</label><input id="p" type="tel" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></div>
       <div class="field"><label for="u">الوحدة</label>
         <select id="u">
           <option>الدور 12 — بنتهاوس 220 م² — 5.8 مليون</option>
@@ -304,6 +304,9 @@ footer a{display:block;line-height:44px;padding:0 2px}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var v=function(id){var el=document.getElementById(id);return el?el.value.trim():''};
+    var pe=document.getElementById('p');
+    if(pe){pe.addEventListener('input',function(){pe.setCustomValidity('')});
+      if(pe.value.replace(/\D/g,'').length<8){pe.setCustomValidity('اكتب رقم موبايل صحيح');pe.reportValidity();return;}}
     var msg='استفسار عن عِمارة - سموحة\n'+
       'الاسم: '+v('n')+'\n'+
       'الموبايل: '+v('p')+'\n'+
