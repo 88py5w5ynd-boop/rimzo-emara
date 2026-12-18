@@ -82,9 +82,10 @@ section{padding:54px 0;border-top:1px solid var(--line)}
 .unit__top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .unit__top b{font-size:17px;font-weight:600}
 .unit__meta{margin-top:4px;font-size:16px;color:#3B4247;line-height:1.55}
-.unit__go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 16px;border:1px solid #B9BAB4;border-radius:1px;font-size:15px;text-decoration:none;color:var(--ink)}
+.unit__go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 16px;border:1px solid #B9BAB4;border-radius:1px;font-size:16px;text-decoration:none;color:var(--ink)}
 .unit--sold{background:#ECECE7}
 .unit--sold .unit__meta{color:#5C6268}
+.n{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .st{font-size:13px;font-weight:600;white-space:nowrap}
 .st.ok{color:var(--ok)}
 .st.no{color:#4E555D;font-weight:500}
@@ -98,12 +99,12 @@ section{padding:54px 0;border-top:1px solid var(--line)}
 .plan .terrace{background:#E6E6DF}
 .specs{display:grid;gap:0;margin-top:24px;border-top:1px solid var(--line)}
 .specs article{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-.specs code{font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:3px}
+.specs code{font-family:var(--mono);font-size:12.5px;direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--accent);padding-top:3px}
 .specs h3{font-size:16.5px;margin-bottom:2px}
 .specs p{font-size:16px;color:var(--muted);line-height:1.7}
 .time{margin-top:22px}
 .time article{display:grid;grid-template-columns:74px 1fr auto;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
-.time time{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.time time{font-family:var(--mono);font-size:12.5px;direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--muted)}
 .time h3{font-size:16.5px;font-weight:600}
 .time em{font-style:normal;font-size:12.5px;font-weight:600;padding:3px 8px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
 .time em.done{color:var(--ok);border-color:#BED8CB}
@@ -166,7 +167,7 @@ footer a{display:block;line-height:44px;padding:0 2px}
 <div class="facts">
   <div><b>12</b><span>دور</span></div>
   <div><b>30</b><span>وحدة</span></div>
-  <div><b>120–220</b><span>متر مربع</span></div>
+  <div><b><span class="n">120–220</span></b><span>متر مربع</span></div>
 </div>
 
 <section id="units">
@@ -178,12 +179,12 @@ footer a{display:block;line-height:44px;padding:0 2px}
         <article class="unit">
           <div class="unit__top"><b>الدور 12</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">بنتهاوس بسطح · 220 م² · 5.8 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%2012%20%28%D8%A8%D9%86%D8%AA%D9%87%D8%A7%D9%88%D8%B3%20%D8%A8%D8%B3%D8%B7%D8%AD%20220%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%2012%20%20%D8%8C%20%D8%A8%D9%86%D8%AA%D9%87%D8%A7%D9%88%D8%B3%20%D8%A8%D8%B3%D8%B7%D8%AD%20220%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit">
           <div class="unit__top"><b>الدور 11</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">3 غرف · 175 م² · 4.6 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%2011%20%283%20%D8%BA%D8%B1%D9%81%20175%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%2011%20%20%D8%8C%203%20%D8%BA%D8%B1%D9%81%20175%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit unit--sold">
           <div class="unit__top"><b>الدور 10</b><span class="st no">اتحجز</span></div>
@@ -193,17 +194,17 @@ footer a{display:block;line-height:44px;padding:0 2px}
         <article class="unit">
           <div class="unit__top"><b>الدور 9</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">3 غرف · 165 م² · 4.2 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%209%20%283%20%D8%BA%D8%B1%D9%81%20165%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%209%20%20%D8%8C%203%20%D8%BA%D8%B1%D9%81%20165%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit">
           <div class="unit__top"><b>الدور 8</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">غرفتين · 140 م² · 3.6 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%208%20%28%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%208%20%20%D8%8C%20%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit">
           <div class="unit__top"><b>الدور 7</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">غرفتين · 140 م² · 3.6 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%207%20%28%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%207%20%20%D8%8C%20%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit unit--sold">
           <div class="unit__top"><b>الدور 6</b><span class="st no">اتحجز</span></div>
@@ -213,12 +214,12 @@ footer a{display:block;line-height:44px;padding:0 2px}
         <article class="unit">
           <div class="unit__top"><b>الدور 5</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">غرفتين · 140 م² · 3.6 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%205%20%28%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%205%20%20%D8%8C%20%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit">
           <div class="unit__top"><b>الدور 4</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">غرفتين · 140 م² · 3.6 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%204%20%28%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%204%20%20%D8%8C%20%D8%BA%D8%B1%D9%81%D8%AA%D9%8A%D9%86%20140%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
         <article class="unit unit--sold">
           <div class="unit__top"><b>الدور 3</b><span class="st no">اتحجز</span></div>
@@ -228,7 +229,7 @@ footer a{display:block;line-height:44px;padding:0 2px}
         <article class="unit">
           <div class="unit__top"><b>الدور 2</b><span class="st ok">متاح</span></div>
           <p class="unit__meta">مكاتب · 120 م² · 2.9 مليون جنيه</p>
-          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%202%20%28%D9%85%D9%83%D8%A7%D8%AA%D8%A8%20120%20%D9%85%29" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
+          <a class="unit__go" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%86%20%D9%88%D8%AD%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%202%20%20%D8%8C%20%D9%85%D9%83%D8%A7%D8%AA%D8%A8%20120%20%D9%85" target="_blank" rel="noopener">اسأل عن الوحدة على واتساب</a>
         </article>
       </div>
     <p class="tnote">الدور الأرضي مدخل ومحلات، مش سكني. الأسعار بالجنيه المصري، والجدول محدث 18 ديسمبر 2026. دوس على أي وحدة فاضلة تسأل عنها على واتساب.</p>
@@ -237,8 +238,8 @@ footer a{display:block;line-height:44px;padding:0 2px}
 <section id="price">
   <div class="wrap">
     <p class="eyebrow">الأسعار</p>
-    <h2>60% على 4 سنين، والباقي يوم المفتاح</h2>
-    <p class="lede">مفيش فوايد ومفيش رسوم مخفية. الـ60% بتتقسم على 48 شهر، والـ40% الباقية بتدفعها يوم ما تستلم.</p>
+    <h2><span class="n">60%</span> على 4 سنين، والباقي يوم المفتاح</h2>
+    <p class="lede">مفيش فوايد ومفيش رسوم مخفية. الـ<span class="n">60%</span> بتتقسم على 48 شهر، والـ<span class="n">40%</span> الباقية بتدفعها يوم ما تستلم.</p>
     <div class="calc">
       <p class="head">مثال: وحدة 140 متر بـ 3.6 مليون جنيه</p>
       <div class="big">45,000 <span style="font-family:var(--sans);font-size:14px;color:var(--muted)">جنيه في الشهر</span></div>
@@ -264,7 +265,7 @@ footer a{display:block;line-height:44px;padding:0 2px}
       <div><b>حمام 2</b><span>6 م²</span></div>
       <div class="full terrace"><b>تراس</b><span>18 م² · على ناحية البحر</span></div>
     </div>
-    <p class="tnote">مجموع المسطحات في الرسم: 42+12+22+18+19+8+6+18 = 145 متر صافي، والإجمالي 165 متر. الوحدات 140 متر بنفس التقسيم من غير الغرفة التالتة، والبنتهاوس 220 متر وفوقه سطح خاص.</p>
+    <p class="tnote">مجموع المسطحات في الرسم: <span class="n">42+12+22+18+19+8+6+18 = 145</span> متر صافي، والإجمالي 165 متر. الوحدات 140 متر بنفس التقسيم من غير الغرفة التالتة، والبنتهاوس 220 متر وفوقه سطح خاص.</p>
   </div>
 </section>
 
