@@ -32,7 +32,7 @@
     if (fmt === 'firstNode') return ar(v);
     if (fmt === 'ar-unit') return ar(v) + ' ج.م';
     if (fmt === 'unit') return v + ' ج.م';
-    if (fmt === 'ar') return ar(v).replace(/\./g, '٫');
+    if (fmt === 'ar') return ar(typeof v === 'number' ? v.toFixed(2) : v).replace(/\./g, '٫');
     return String(v);
   }
 
