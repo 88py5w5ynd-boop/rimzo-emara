@@ -32,7 +32,7 @@
     if (fmt === 'firstNode') return ar(v);
     if (fmt === 'ar-unit') return ar(v) + ' ج.م';
     if (fmt === 'unit') return v + ' ج.م';
-    if (fmt === 'ar') return ar(v);
+    if (fmt === 'ar') return ar(v).replace(/\./g, '٫');
     return String(v);
   }
 
@@ -161,6 +161,7 @@
   function cardPricePatch() {
     (model.products || []).forEach(function (p) {
       if (p.priceSel || !p.name || p.price === '' || p.price == null) return;
+      if (p.priceFmt && p.priceFmt !== 'firstNode') return;
       try {
         var cands = document.querySelectorAll('article,li,div,section');
         var card = null;
